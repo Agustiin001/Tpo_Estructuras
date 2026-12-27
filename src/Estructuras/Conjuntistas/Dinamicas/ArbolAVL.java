@@ -377,8 +377,9 @@ public class ArbolAVL {
     }
 
     
+    //REPASAR Y ANALIZAR tanto el metodo To String como el auxiliar
     @Override
-     public String toString() {
+    public String toString() {
         //retornamos un string 
         String retorno = "ARBOL NULO";
 
@@ -392,30 +393,30 @@ public class ArbolAVL {
     private String auxToString(NodoAVL raiz) {
         String retorno = "arbol vacio";
         if (raiz != null) {
-            retorno = raiz.getElemento().toString() + "->";
+            //muestra la clave y la altura del nodo
+            retorno = raiz.getElemento().toString() + " (alt: " + raiz.getAltura() + ")";   // <-- CAMBIO 1
 
             //dependiendo si la raiz tiene HI Y HD los agrega o pone un - en caso de que no tangan hijos
             if (raiz.getIzquierdo() != null) {
-                retorno += " HI:" + raiz.getIzquierdo().getElemento().toString();
+                retorno += " HI: " + raiz.getIzquierdo().getElemento().toString();          
             } else {
-                retorno +=" HI:-";
+                retorno +=" HI: -";                                                          
             }
 
             if (raiz.getDerecho() != null) {
-                retorno += " HD:" + raiz.getDerecho().getElemento().toString();
+                retorno += " HD: " + raiz.getDerecho().getElemento().toString();             
             } else {
-                retorno +=" HD:-";
+                retorno +=" HD: -";                                                         
             }
 
             retorno +="\n"; //salto de linea
 
-            //recorrido del arbol
-            //en caso de que exista hijo izquierdo baja recursivamente
+            //recorrido del arbol en preorden: primero el nodo, despues el hijo izquierdo y despues el derecho
+            //por eso el primer nodo que se muestra es siempre la raiz
             if (raiz.getIzquierdo() != null) {
                 retorno += auxToString(raiz.getIzquierdo());
             }
 
-            //en caso de que exista hijo derecho baja recursivamente
             if (raiz.getDerecho() != null) {
                 retorno +=auxToString(raiz.getDerecho());
             }

@@ -181,8 +181,13 @@ public class Ciudad implements Comparable<Ciudad> {
         return this.nombre.toUpperCase().hashCode();
     }
 
-    @Override
+   @Override
     public String toString(){
+        return this.nombre;
+    }
+
+    // Datos completos de la ciudad, para mostrarla en consultas
+    public String detalle(){
         return this.nombre + " [" + this.nomenclatura + "] Sup: " + this.superficie
                 + " m2, Consumo: " + this.consumoPromedio + " m3/persona/dia";
     }
