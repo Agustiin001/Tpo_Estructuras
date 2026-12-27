@@ -9,6 +9,7 @@ import Estructuras.Lineales.Dinamicas.Lista;
  * y cada vertice tiene su propia lista de arcos que salen de el.
  */
 public class Grafo {
+
     private NodoVert inicio;
 
     public Grafo(){
@@ -29,7 +30,7 @@ public class Grafo {
                 while (aux.getSigVertice() != null) {
                     aux=aux.getSigVertice();
                 }
-                aux.setSigVertice(nuevo);
+                aux.setSigVertice(nuevo);          
             }
             exito=true;
         }

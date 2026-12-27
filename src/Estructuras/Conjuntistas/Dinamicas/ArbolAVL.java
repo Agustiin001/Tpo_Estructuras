@@ -422,4 +422,31 @@ public class ArbolAVL {
         }
         return retorno;
     }
+
+    //otras
+        public Comparable obtener(Comparable buscado){
+        //devuelve el elemento almacenado en el arbol que es igual (compareTo==0) al buscado, o null si no esta
+        Comparable resultado=null;
+        if (!this.esVacio()) {
+            resultado=obtenerAux(this.raiz, buscado);
+        }
+        return resultado;
+    }
+    private Comparable obtenerAux(NodoAVL n, Comparable buscado){
+        Comparable resultado=null;
+        int aux=buscado.compareTo(n.getElemento());
+        if (aux == 0) {
+            //es el elemento buscado, devuelvo el que esta guardado en el arbol
+            resultado=n.getElemento();
+        }else if (aux < 0) {
+            if (n.getIzquierdo() != null) {
+                resultado=obtenerAux(n.getIzquierdo(), buscado);
+            }
+        }else{
+            if (n.getDerecho() != null) {
+                resultado=obtenerAux(n.getDerecho(), buscado);
+            }
+        }
+        return resultado;
+    }
 }
