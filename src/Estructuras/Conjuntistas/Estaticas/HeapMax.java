@@ -126,7 +126,7 @@ public class HeapMax {
         return clon;
     }
 
-    /* 
+    
     @Override
     public String toString(){
         String retorno=" ";
@@ -156,6 +156,6 @@ public class HeapMax {
             }
         }
         return retorno;
-    }*/
+    }
    
 }

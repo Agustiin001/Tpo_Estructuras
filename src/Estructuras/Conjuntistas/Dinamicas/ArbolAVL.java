@@ -376,7 +376,7 @@ public class ArbolAVL {
         nClon.recalcularAltura();
     }
 
-    /* 
+    
     @Override
      public String toString() {
         //retornamos un string 
@@ -387,7 +387,7 @@ public class ArbolAVL {
         }
 
         return retorno;
-    }*/
+    }
 
     private String auxToString(NodoAVL raiz) {
         String retorno = "arbol vacio";

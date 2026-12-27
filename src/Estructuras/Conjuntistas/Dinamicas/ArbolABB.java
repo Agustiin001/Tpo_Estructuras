@@ -345,7 +345,7 @@ public class ArbolABB {
         }
     }
 
-    /* 
+    
     @Override
      public String toString() {
         //retornamos un string 
@@ -356,7 +356,7 @@ public class ArbolABB {
         }
 
         return retorno;
-    }*/
+    }
 
      private String auxToString(NodoABB raiz) {
         String retorno = "";

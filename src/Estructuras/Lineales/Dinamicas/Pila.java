@@ -61,7 +61,7 @@ public class Pila {
         return clon;
     }
 
-    /* 
+    
     @Override
     public String toString(){
         String s="";
@@ -82,6 +82,6 @@ public class Pila {
             s +="]";
         }
         return s;
-    }*/
+    }
 
 }

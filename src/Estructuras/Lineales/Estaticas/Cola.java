@@ -88,7 +88,7 @@ public class Cola {
 
         
     
-    /* 
+    
     @Override
     public String toString(){
         String s="";
@@ -112,7 +112,7 @@ public class Cola {
             s+="]";
         }
         return s;
-    }*/
+    }
 
         
 }

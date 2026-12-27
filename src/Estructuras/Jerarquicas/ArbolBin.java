@@ -244,7 +244,7 @@ public class ArbolBin {
         }
     }
 
-    /* 
+    
     @Override
     public String toString() {
         String resultado = "";
@@ -253,7 +253,7 @@ public class ArbolBin {
             resultado = auxToString(this.raiz);
         }
         return resultado;
-    }*/
+    }
     private String auxToString(NodoBin nodo) {
         String resultado = "";
         if (nodo != null) {

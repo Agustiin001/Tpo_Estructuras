@@ -71,7 +71,7 @@ public class Pila {
     
     }
     
-    /* 
+    
    @Override
     public String toString() {
         String s = "";
@@ -92,6 +92,6 @@ public class Pila {
             s +="]";
         }
         return s;
-    }*/
+    }
 
 }

@@ -134,7 +134,7 @@ public class Lista {
         return clon;
     }
 
-    /* 
+    
     @Override
     public String toString(){
         String s="";
@@ -154,5 +154,5 @@ public class Lista {
             s+="]";
         }
         return s;
-   }*/
+   }
 }

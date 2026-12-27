@@ -132,7 +132,7 @@ public class HeapMin {
         return clon;
     }
 
-    /* 
+    
     @Override
     public String toString(){
         String retorno=" ";
@@ -162,6 +162,6 @@ public class HeapMin {
             }
         }
         return retorno;
-    }*/
+    }
 
 }

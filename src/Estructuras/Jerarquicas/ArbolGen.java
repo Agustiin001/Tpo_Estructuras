@@ -270,11 +270,11 @@ public class ArbolGen {
         }
     }
     
-    /* 
+    
     @Override
     public String toString(){
         return toStringAux(this.raiz);
-    }*/
+    }
     private String toStringAux(NodoGen n){
         String s="";
         if(n != null){
