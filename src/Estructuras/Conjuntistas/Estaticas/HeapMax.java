@@ -5,6 +5,10 @@ public class HeapMax {
     private int ultimo;
     private int TAMANIO = 20;
 
+    public HeapMax() {
+        this(19);
+    }
+
     public HeapMax(int capacidad) {
         this.TAMANIO = capacidad + 1;
         this.heap = new Comparable[TAMANIO];
@@ -115,7 +119,7 @@ public class HeapMax {
 
       
     public HeapMax clone(){
-         HeapMax clon = new  HeapMax();
+         HeapMax clon = new HeapMax(this.TAMANIO - 1);
         //clonamos toda la estrcutura del arreglo
         for (int i = 1; i <= this.ultimo; i++) {
             clon.heap[i] = this.heap[i]; 
