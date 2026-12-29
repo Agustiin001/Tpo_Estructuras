@@ -5,10 +5,10 @@ public class HeapMax {
     private int ultimo;
     private int TAMANIO = 20;
 
-    public HeapMax(){
+    public HeapMax(int capacidad) {
+        this.TAMANIO = capacidad + 1;
         this.heap = new Comparable[TAMANIO];
         this.ultimo = 0;
-
     }
     public boolean insertar(Comparable elemento){
         boolean exito=false;

@@ -99,6 +99,17 @@ public class Ciudad implements Comparable<Ciudad> {
         return metrosCubicos;
     }
 
+    public void aprovisionar(double caudalPorHora) {
+        for (int a = 0; a < CANT_ANIOS; a++) {
+            for (int m = 1; m <= CANT_MESES; m++) {
+                int anio = ANIO_INICIAL + a;
+                int dias = YearMonth.of(anio, m).lengthOfMonth();
+                double transportable = caudalPorHora * 24 * dias;
+                double demanda = this.volumenAgua(anio, m);
+                this.aprovisionamiento[a][m - 1] = Math.min(transportable, demanda);
+            }
+        }
+    }
     // ----------------------------------------------------------------- CONSUMO
 
     // Volumen de agua (m3) que consume la ciudad en un mes: habitantes x consumo por persona por dia x dias del mes
